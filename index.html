@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rasul Abulaisov — Social Media Manager Portfolio</title>
+<meta name="description" content="Портфолио SMM-специалиста Расула Абулайсова: Reels, таргетированная реклама, лидогенерация, аналитика.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#16100f; --card:#211a1a; --line:rgba(255,255,255,.14);
+  --paper:#f6f0e4; --red:#e3111b; --redhi:#ff4a52; --wine:#6a0e16; --sand:#e9dfcb; --muted:#8c8c96;
+  --display:'Unbounded','Manrope',system-ui,sans-serif;
+  --body:'Manrope',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:#fff;font-family:var(--body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+section{position:relative;padding:110px 6vw;min-height:100vh;display:flex;flex-direction:column;justify-content:center}
+.dark{background:var(--ink);color:#fff}
+.paper{background:var(--paper);color:var(--ink)}
+.white{background:#fff;color:var(--ink)}
+.red{background:var(--red);color:#fff}
+.h2{font-family:var(--display);font-weight:800;font-size:clamp(34px,6vw,92px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.kicker{font-family:var(--display);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:26px;display:flex;gap:14px;align-items:center}
+.kicker::before{content:"";width:40px;height:2px;background:currentColor}
+.lead{font-size:clamp(16px,1.5vw,21px);max-width:720px;opacity:.85}
+.pg{position:absolute;top:74px;right:6vw;font-family:var(--display);font-size:12px;letter-spacing:.14em;opacity:.55}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:rgba(246,240,228,.88);backdrop-filter:blur(10px);color:var(--ink);border-bottom:1px solid rgba(22,16,15,.1)}
+nav .logo{font-family:var(--display);font-weight:800;font-size:14px;letter-spacing:.04em}
+nav ul{display:flex;gap:26px;list-style:none;font-size:13px;font-weight:600}
+nav ul a{opacity:.8}nav ul a:hover{opacity:1}
+@media(max-width:860px){nav ul{display:none}}
+
+/* COVER */
+#cover{padding-top:120px;overflow:hidden}
+.cover-top{display:flex;justify-content:space-between;font-family:var(--display);font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.75;margin-bottom:5vh}
+.cover-title{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.04em;font-size:clamp(46px,10.5vw,170px);position:relative;z-index:2}
+.cover-title .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+.cover-title .y{color:var(--red)}
+.cover-sub{display:flex;gap:40px;flex-wrap:wrap;margin-top:5vh;position:relative;z-index:2;align-items:flex-end;justify-content:space-between}
+.cover-sub .who{font-size:clamp(18px,2vw,28px);font-weight:700}
+.cover-sub .who span{display:block;font-weight:400;font-size:15px;opacity:.65;margin-top:6px;max-width:420px}
+.btn{display:inline-flex;gap:10px;align-items:center;background:var(--red);color:#fff;font-weight:800;padding:16px 28px;border-radius:100px;font-size:15px;transition:transform .25s}
+.btn:hover{transform:translateY(-3px) rotate(-1deg)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}
+.fan{position:absolute;right:4vw;top:16vh;width:min(46vw,640px);height:70vh;z-index:1;pointer-events:none}
+.fan figure{position:absolute;width:42%;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(60,10,10,.35);border:4px solid #fff}
+.fan figure:nth-child(1){left:0;top:12%;transform:rotate(-9deg)}
+.fan figure:nth-child(2){left:30%;top:0;transform:rotate(3deg);z-index:2}
+.fan figure:nth-child(3){left:58%;top:16%;transform:rotate(11deg)}
+.marquee{position:absolute;left:0;right:0;bottom:0;background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font-family:var(--display);font-weight:800;font-size:15px;letter-spacing:.06em;z-index:3}
+.marquee div{display:inline-block;animation:mq 28s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media(max-width:860px){.fan{position:relative;right:auto;top:auto;width:100%;height:340px;margin-top:30px}}
+
+/* HELLO */
+#hello .big{font-family:var(--display);font-weight:800;font-size:clamp(70px,17vw,300px);line-height:.88;letter-spacing:-.05em;text-transform:uppercase}
+.hello-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:6vw;margin-top:5vh;align-items:end}
+.hello-grid p{font-size:clamp(16px,1.5vw,20px);font-weight:500;margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{border:1.5px solid currentColor;border-radius:100px;padding:8px 16px;font-size:13px;font-weight:700}
+.red .chip{border-color:#fff}
+.id-card{background:var(--ink);color:#fff;border-radius:24px;padding:30px}
+.id-card dl{display:grid;grid-template-columns:auto 1fr;gap:12px 24px;font-size:14px}
+.id-card dt{opacity:.55}
+.id-card dd{font-weight:700}
+@media(max-width:860px){.hello-grid{grid-template-columns:1fr}}
+
+/* RESULTS */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:6vh 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 24px}
+.kpi b{display:block;font-family:var(--display);font-size:clamp(30px,3.6vw,56px);font-weight:800;color:var(--redhi);letter-spacing:-.04em;line-height:1}
+.kpi span{display:block;margin-top:12px;font-size:14px;opacity:.75}
+@media(max-width:960px){.kpis{grid-template-columns:1fr 1fr}}
+.proof{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:start}
+.proof figure{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--line)}
+.proof figcaption{background:var(--card);padding:14px 16px;font-size:13px;opacity:.9}
+@media(max-width:960px){.proof{grid-template-columns:1fr 1fr}}
+
+/* METRICS */
+.mgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:5vh}
+.m{background:#fff;border:1.5px solid var(--ink);border-radius:20px;padding:22px;display:flex;flex-direction:column;min-height:250px;transition:transform .3s,background .3s}
+.m:hover{transform:translateY(-6px);background:var(--red);color:#fff}
+.m:hover .fx{border-color:rgba(255,255,255,.5)}
+.m .ab{font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.04em}
+.m .nm{font-size:12px;font-weight:700;opacity:.6;text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+.m .fx{font-size:13px;margin:14px 0;font-weight:600;border-top:1px dashed rgba(0,0,0,.3);border-bottom:1px dashed rgba(0,0,0,.3);padding:8px 0}
+.m .vl{font-family:var(--display);font-weight:800;font-size:24px;margin-top:auto}
+.m .ds{font-size:12.5px;opacity:.7;margin-top:6px}
+.m.real{background:var(--ink);color:#fff}
+.m.real:hover{background:var(--ink)}
+.m{background:#fff;border-color:rgba(22,16,15,.85)}
+.m.real .vl{color:var(--redhi)}
+.m.real .fx{border-color:rgba(255,255,255,.3)}
+@media(max-width:1100px){.mgrid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.mgrid{grid-template-columns:1fr 1fr}}
+.note{font-size:12.5px;opacity:.65;margin-top:22px;max-width:900px}
+.funnel{margin-top:6vh;display:flex;gap:0;align-items:stretch;flex-wrap:wrap}
+.fs{flex:1 1 140px;padding:22px 18px;background:var(--ink);color:#fff;clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%,8% 50%);text-align:center;margin-right:-14px}
+.fs:first-child{clip-path:polygon(0 0,92% 0,100% 50%,92% 100%,0 100%)}
+.fs b{display:block;font-family:var(--display);font-size:22px;color:var(--redhi)}
+.fs span{font-size:12px;opacity:.75}
+.fs:nth-child(even){background:var(--wine)}
+@media(max-width:760px){.fs{clip-path:none!important;margin:0 0 8px;flex-basis:100%}}
+
+/* CASES */
+.case{display:grid;grid-template-columns:1fr 1.3fr;gap:5vw;margin-top:7vh;padding-top:7vh;border-top:1px solid var(--line)}
+.case:first-of-type{border:none;padding-top:0}
+.case .tag{font-family:var(--display);font-size:12px;color:var(--redhi);letter-spacing:.14em;text-transform:uppercase}
+.case h3{font-family:var(--display);font-size:clamp(28px,4vw,56px);font-weight:800;text-transform:uppercase;letter-spacing:-.03em;line-height:1;margin:14px 0 10px}
+.case .role{opacity:.65;font-size:14px;margin-bottom:22px}
+.case ul{list-style:none;display:grid;gap:10px;font-size:14.5px}
+.case li{padding-left:22px;position:relative}
+.case li::before{content:"";position:absolute;left:0;top:.65em;width:10px;height:2px;background:var(--redhi)}
+.case .nums{display:flex;gap:28px;flex-wrap:wrap;margin:26px 0 0}
+.case .nums b{display:block;font-family:var(--display);font-size:32px;color:var(--redhi);letter-spacing:-.03em}
+.case .nums span{font-size:12px;opacity:.7}
+@media(max-width:900px){.case{grid-template-columns:1fr}}
+.reels{display:flex;gap:16px;overflow-x:auto;padding-bottom:18px;scroll-snap-type:x mandatory;scrollbar-color:var(--red) transparent}
+.reel{flex:0 0 230px;scroll-snap-align:start;position:relative;border-radius:20px;overflow:hidden;background:#000;aspect-ratio:9/16;cursor:pointer;border:1px solid var(--line)}
+.reel video,.reel img{width:100%;height:100%;object-fit:cover}
+.reel .pl{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 55%,rgba(0,0,0,.65));transition:opacity .3s}
+.reel .pl i{width:58px;height:58px;border-radius:50%;background:var(--red);display:grid;place-items:center}
+.reel .pl i::after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:5px}
+.reel.on .pl{opacity:0;pointer-events:none}
+.reel .cap{position:absolute;left:14px;right:14px;bottom:12px;font-size:12px;font-weight:700;z-index:2;pointer-events:none;text-shadow:0 1px 8px #000}
+.hint{font-size:12px;opacity:.55;margin-top:6px}
+
+/* DESIGNS */
+.designs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:6vh;align-items:start}
+.designs figure{border-radius:20px;overflow:hidden;border:1.5px solid var(--ink);background:#fff;transition:transform .35s}
+.designs figure:nth-child(odd){transform:translateY(30px)}
+.designs figure:hover{transform:translateY(-8px) rotate(-1.2deg)}
+.designs figcaption{padding:12px 14px;font-size:12.5px;font-weight:700;background:var(--red);color:#fff}
+@media(max-width:900px){.designs{grid-template-columns:1fr 1fr}}
+
+/* PROCESS */
+.steps{display:grid;grid-template-columns:repeat(7,1fr);gap:0;margin-top:7vh;border-top:2px solid #fff}
+.st{padding:24px 14px 0 0;position:relative}
+.st::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;background:#fff;border-radius:50%}
+.st small{font-family:var(--display);font-size:11px;opacity:.6}
+.st h4{font-family:var(--display);font-size:15px;text-transform:uppercase;margin:8px 0;letter-spacing:-.01em}
+.st p{font-size:13px;opacity:.8}
+@media(max-width:960px){.steps{grid-template-columns:1fr 1fr;border:none}.st{border-top:2px solid #fff;margin-bottom:16px}}
+
+/* SKILLS */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:6vh}
+.col{border:1.5px solid var(--ink);border-radius:22px;padding:28px;background:#fff}
+.col h4{font-family:var(--display);font-size:14px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:16px}
+.col .chip{display:inline-block;margin:0 6px 8px 0;border-width:1px;font-weight:600;font-size:12.5px}
+.col p{font-size:14px;margin-bottom:10px}
+.col p b{font-family:var(--display);font-size:12px}
+@media(max-width:960px){.cols{grid-template-columns:1fr}}
+
+/* FINAL */
+#final{text-align:left}
+.final-text{font-family:var(--display);font-weight:600;font-size:clamp(20px,3vw,44px);line-height:1.22;letter-spacing:-.02em;max-width:1200px}
+.final-text p+p{margin-top:.9em;color:var(--redhi)}
+.final-text::before{content:"“";display:block;font-size:1.8em;line-height:.6;color:var(--redhi);font-weight:800;margin-bottom:.1em}
+.contacts{display:flex;gap:16px;flex-wrap:wrap;margin-top:7vh}
+footer{margin-top:9vh;display:flex;justify-content:space-between;font-size:12px;opacity:.55;flex-wrap:wrap;gap:10px;border-top:1px solid var(--line);padding-top:20px}
+
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#cover">R.ABULAISOV</a>
+  <ul>
+    <li><a href="#hello">Обо мне</a></li>
+    <li><a href="#results">Результаты</a></li>
+    <li><a href="#metrics">Метрики</a></li>
+    <li><a href="#cases">Кейсы</a></li>
+    <li><a href="#designs">Макеты</a></li>
+    <li><a href="#process">Процесс</a></li>
+    <li><a href="#final">Контакты</a></li>
+  </ul>
+</nav>
+
+<!-- 01 COVER (EN) -->
+<section id="cover" class="paper">
+  <span class="pg">01 / 08</span>
+  <div class="cover-top"><span>Portfolio — 2026</span><span>Makhachkala, Russia</span></div>
+  <h1 class="cover-title">Social<br><span class="o">Media</span><br><span class="y">Manager</span></h1>
+  <div class="fan" aria-hidden="true">
+    <figure><img src="assets/img/mk2.jpg" alt=""></figure>
+    <figure><img src="assets/img/mk1.jpg" alt=""></figure>
+    <figure><img src="assets/img/mk5.jpg" alt=""></figure>
+  </div>
+  <div class="cover-sub">
+    <div class="who">Rasul Abulaisov
+      <span>Reels maker, performance-driven SMM and lead generation. From script to published post — and to the sales report.</span>
+    </div>
+    <a class="btn" href="#hello">View portfolio ↓</a>
+  </div>
+  <div class="marquee"><div>
+    REELS ✦ STORIES ✦ TARGETED ADS ✦ CONTENT STRATEGY ✦ LEAD GENERATION ✦ ANALYTICS ✦ REELS ✦ STORIES ✦ TARGETED ADS ✦ CONTENT STRATEGY ✦ LEAD GENERATION ✦ ANALYTICS ✦ REELS ✦ STORIES ✦ TARGETED ADS ✦ CONTENT STRATEGY ✦ LEAD GENERATION ✦ ANALYTICS ✦ REELS ✦ STORIES ✦ TARGETED ADS ✦ CONTENT STRATEGY ✦ LEAD GENERATION ✦ ANALYTICS ✦
+  </div></div>
+</section>
+
+<!-- 02 МИР ВАМ -->
+<section id="hello" class="red">
+  <span class="pg">02 / 08</span>
+  <div class="kicker rv">Обо мне</div>
+  <h2 class="big rv">Мир<br>Вам</h2>
+  <div class="hello-grid">
+    <div class="rv">
+      <p>Меня зовут Расул Абулайсов. Я SMM-специалист, который мыслит не лайками, а заявками, продажами и стоимостью привлечения клиента.</p>
+      <p>Веду полный цикл: идея, сценарий, съёмка, монтаж, выкладка, таргетированная реклама и разбор цифр. Социальные сети для меня — управляемый канал продаж, а не витрина.</p>
+      <div class="chips">
+        <span class="chip">SMM-стратегия</span><span class="chip">Reels / Stories</span><span class="chip">Таргет</span><span class="chip">Лидогенерация</span><span class="chip">Аналитика</span><span class="chip">Сценарии</span>
+      </div>
+    </div>
+    <div class="id-card rv">
+      <dl>
+        <dt>Специализация</dt><dd>SMM, контент, reels-мейкер, stories-мейкер</dd>
+        <dt>Опыт</dt><dd>4 года 8 месяцев</dd>
+        <dt>Сейчас</dt><dd>Медиа Сила, Махачкала — помощник маркетолога</dd>
+        <dt>Ниши</dt><dd>Ритейл техники, автосервис, электроника, страйкбол</dd>
+        <dt>Языки</dt><dd>Русский C2 · English C1 · العربية B1 · Аварский</dd>
+        <dt>Связь</dt><dd>Telegram @uskudu</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 03 РЕЗУЛЬТАТЫ -->
+<section id="results" class="dark">
+  <span class="pg">03 / 08</span>
+  <div class="kicker rv">Результаты</div>
+  <h2 class="h2 rv">Цифры,<br>а не слова</h2>
+  <div class="kpis">
+    <div class="kpi rv"><b data-count="4.5" data-dec="1" data-suf=" млн">0</b><span>просмотров в месяц</span></div>
+    <div class="kpi rv"><b data-count="54.4" data-dec="1" data-suf=" тыс">0</b><span>взаимодействий в месяц</span></div>
+    <div class="kpi rv"><b data-count="4.5" data-dec="1" data-suf=" тыс">0</b><span>новых подписчиков</span></div>
+    <div class="kpi rv"><b data-count="200" data-suf="–300">0</b><span>лидов в день в среднем</span></div>
+  </div>
+  <div class="proof">
+    <figure class="rv"><img src="assets/img/stat-views.jpg" alt="Статистика Instagram: просмотры"><figcaption>4,24 млн просмотров за 30 дней: Reels — 2,6 млн, Stories — 1,5 млн. Чистый прирост +2 968.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/stat-top.jpg" alt="Топ контента по просмотрам"><figcaption>Лидер месяца — ролик со снижением цен на холодильники: 242,5 тыс. просмотров.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/stat-subs.jpg" alt="Топ контента по подпискам"><figcaption>Один ролик принёс 823 подписки. Контент проверяется по приросту, а не по ощущениям.</figcaption></figure>
+    <figure class="rv"><img src="assets/img/ig-reel.jpg" alt="Reels в Instagram"><figcaption>Reels «Телевизоры от 20 000»: 743 лайка, 205 комментариев, 1 171 пересылка.</figcaption></figure>
+  </div>
+</section>
+
+<!-- 04 МЕТРИКИ -->
+<section id="metrics" class="paper">
+  <span class="pg">04 / 08</span>
+  <div class="kicker rv">Маркетинг в цифрах</div>
+  <h2 class="h2 rv">Воронка<br>и юнит-экономика</h2>
+  <p class="lead rv" style="margin-top:22px">Любой креатив оцениваю по цепочке от показа до прибыли. Ниже — модель месячной воронки на базе реальных вводных: рекламный бюджет 160 000 ₽ и 5 000+ лидов в месяц.</p>
+
+  <div class="funnel rv">
+    <div class="fs"><b>1,33 млн</b><span>показов</span></div>
+    <div class="fs"><b>28 000</b><span>кликов</span></div>
+    <div class="fs"><b>5 000</b><span>лидов</span></div>
+    <div class="fs"><b>2 000</b><span>целевых лидов</span></div>
+    <div class="fs"><b>75</b><span>заказов</span></div>
+    <div class="fs"><b>2,85 млн ₽</b><span>выручка</span></div>
+  </div>
+
+  <div class="mgrid">
+    <div class="m real rv"><div class="ab">CPL</div><div class="nm">Cost per Lead</div><div class="fx">бюджет ÷ лиды</div><div class="vl">32 ₽</div><div class="ds">160 000 ₽ ÷ 5 000 лидов. Стоимость одной заявки.</div></div>
+    <div class="m rv"><div class="ab">CTR</div><div class="nm">Click-Through Rate</div><div class="fx">клики ÷ показы × 100%</div><div class="vl">2,1%</div><div class="ds">Кликабельность креатива. Главный сигнал силы оффера и обложки.</div></div>
+    <div class="m rv"><div class="ab">CPC</div><div class="nm">Cost per Click</div><div class="fx">бюджет ÷ клики</div><div class="vl">5,7 ₽</div><div class="ds">Цена клика при CPM около 120 ₽.</div></div>
+    <div class="m rv"><div class="ab">CR</div><div class="nm">Conversion Rate</div><div class="fx">действия ÷ клики × 100%</div><div class="vl">17,9%</div><div class="ds">Клик → заявка. Далее заявка → заказ: 1,5%.</div></div>
+    <div class="m rv"><div class="ab">CPA</div><div class="nm">Cost per Action</div><div class="fx">бюджет ÷ целевые действия</div><div class="vl">80 ₽</div><div class="ds">Целевой лид (прошёл квалификацию, 40% от всех лидов).</div></div>
+    <div class="m rv"><div class="ab">CPO</div><div class="nm">Cost per Order</div><div class="fx">бюджет ÷ заказы</div><div class="vl">2 133 ₽</div><div class="ds">Стоимость оплаченного заказа: 160 000 ÷ 75.</div></div>
+    <div class="m rv"><div class="ab">CAC</div><div class="nm">Customer Acquisition Cost</div><div class="fx">затраты ÷ новые клиенты</div><div class="vl">2 667 ₽</div><div class="ds">60 новых клиентов из 75 заказов. Остальные — повторные.</div></div>
+    <div class="m rv"><div class="ab">AOV</div><div class="nm">Average Order Value</div><div class="fx">выручка ÷ заказы</div><div class="vl">38 000 ₽</div><div class="ds">Средний чек бытовой техники.</div></div>
+    <div class="m rv"><div class="ab">ROAS</div><div class="nm">Return on Ad Spend</div><div class="fx">выручка ÷ рекл. бюджет</div><div class="vl">17,8×</div><div class="ds">2 850 000 ₽ ÷ 160 000 ₽. Каждый рубль рекламы вернул 17,8 ₽ выручки.</div></div>
+    <div class="m rv"><div class="ab">ROMI</div><div class="nm">Return on Marketing Investment</div><div class="fx">(маржа − затраты) ÷ затраты</div><div class="vl">221%</div><div class="ds">При валовой марже 18%: (513 000 − 160 000) ÷ 160 000.</div></div>
+    <div class="m rv"><div class="ab">LTV</div><div class="nm">Lifetime Value</div><div class="fx">AOV × маржа × покупки</div><div class="vl">10 944 ₽</div><div class="ds">38 000 × 18% × 1,6 покупки. LTV / CAC = 4,1 — модель здорова при норме от 3.</div></div>
+    <div class="m rv"><div class="ab">CPM</div><div class="nm">Cost per Mille</div><div class="fx">бюджет ÷ показы × 1000</div><div class="vl">≈120 ₽</div><div class="ds">Цена тысячи показов. Базовый индикатор аукциона и качества аудитории.</div></div>
+  </div>
+  <p class="note rv">Тёмные карточки основаны на фактических данных (бюджет 160 000 ₽/мес, 5 000+ лидов/мес). Остальные значения — расчётная модель воронки для демонстрации методики; фактические показатели по проектам — NDA.</p>
+</section>
+
+<!-- 05 КЕЙСЫ -->
+<section id="cases" class="dark">
+  <span class="pg">05 / 08</span>
+  <div class="kicker rv">Кейсы</div>
+  <h2 class="h2 rv">Видео от сценария<br>до выкладки</h2>
+
+  <div class="case rv">
+    <div>
+      <div class="tag">Апрель — Ноябрь 2026 · Махачкала</div>
+      <h3>Медиа Сила</h3>
+      <div class="role">Помощник маркетолога · ритейл бытовой техники</div>
+      <ul>
+        <li>Системное привлечение 5 000+ лидов в месяц через digital-рекламу при бюджете 160 000 ₽.</li>
+        <li>Полный цикл Reels: идея, организация, съёмка, монтаж, выкладка, реклама.</li>
+        <li>Перевёл ведение соцсетей от контентной модели к заявкам, продажам и измеримым показателям.</li>
+        <li>Сотни тестов креативов, офферов и аудиторных гипотез; коллаборации с компаниями из разных сфер.</li>
+      </ul>
+      <div class="nums">
+        <div><b>4,5 млн</b><span>просмотров / мес</span></div>
+        <div><b>200–300</b><span>лидов / день</span></div>
+        <div><b>+2 968</b><span>подписчиков за 30 дн.</span></div>
+      </div>
+    </div>
+    <div>
+      <div class="reels">
+        <div class="reel" data-v="assets/v/reel1.mp4"><img src="assets/img/reel1.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Вертикальный пылесос</div></div>
+        <div class="reel" data-v="assets/v/reel4.mp4"><img src="assets/img/reel4.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Стиральные машины: честный обзор</div></div>
+        <div class="reel" data-v="assets/v/reel5.mp4"><img src="assets/img/reel5.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Жизнь магазина</div></div>
+        <div class="reel" data-v="assets/v/reel2.mp4"><img src="assets/img/reel2.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Креатив №1</div></div>
+        <div class="reel" data-v="assets/v/reel3.mp4"><img src="assets/img/reel3.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Креатив №2</div></div>
+      </div>
+      <p class="hint">Нажмите на ролик, чтобы воспроизвести. ← листайте →</p>
+    </div>
+  </div>
+
+  <div class="case rv">
+    <div>
+      <div class="tag">Апрель 2024 — Ноябрь 2025 · Хасавюрт</div>
+      <h3>Асгаз</h3>
+      <div class="role">SMM-менеджер · автомастерская и автосервис</div>
+      <ul>
+        <li>Перевёл аккаунт от рекламного контента к экспертному и развлекательному — вырос органический охват.</li>
+        <li>Построил систему контента вокруг реальных кейсов ремонта: выросли доверие и количество обращений.</li>
+        <li>Сегментировал аудиторию по типу автомобиля, потребности и виду ремонта; запускал сезонные офферы в таргете.</li>
+        <li>Определил самые эффективные офферы и форматы по статистике обращений; рекомендовал продвигать маржинальные услуги.</li>
+      </ul>
+      <div class="nums"><div><b>1 г. 8 мес.</b><span>в проекте</span></div><div><b>Стабильный</b><span>поток обращений из соцсетей</span></div></div>
+    </div>
+    <div>
+      <div class="reels">
+        <div class="reel" data-v="assets/v/reel10.mp4"><img src="assets/img/reel10.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Чанганы всё чаще приезжают</div></div>
+      </div>
+      <p class="hint">Ролик снят и смонтирован на территории автосервиса.</p>
+    </div>
+  </div>
+
+  <div class="case rv">
+    <div>
+      <div class="tag">Март — Декабрь 2026 · Дагестан</div>
+      <h3>Dagstrike</h3>
+      <div class="role">SMM-менеджер · страйкбольный клуб</div>
+      <ul>
+        <li>Вёл Instagram клуба: контент-план по игровому сезону, анонсы игр, сторис с живой записью на игру.</li>
+        <li>Снимал и монтировал репортажные Reels: подготовка к игре, экипировка, эмоции участников и ход матча.</li>
+        <li>Выстроил путь «ролик → директ → запись на игру», чтобы контент приводил новых игроков, а не только просмотры.</li>
+        <li>Собрал узнаваемый визуальный стиль: единые обложки, субтитры и ритм монтажа для всех роликов.</li>
+      </ul>
+      <div class="nums"><div><b>9 мес.</b><span>с весны до декабря 2026</span></div><div><b>Reels</b><span>основной формат роста</span></div></div>
+    </div>
+    <div>
+      <div class="reels">
+        <div class="reel" data-v="assets/v/reel7.mp4"><img src="assets/img/reel7.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Полигон: «Попробуй»</div></div>
+        <div class="reel" data-v="assets/v/reel8.mp4"><img src="assets/img/reel8.jpg" alt=""><div class="pl"><i></i></div><div class="cap">На игре</div></div>
+        <div class="reel" data-v="assets/v/reel9.mp4"><img src="assets/img/reel9.jpg" alt=""><div class="pl"><i></i></div><div class="cap">До игры</div></div>
+      </div>
+      <p class="hint">Сценарий, съёмка, монтаж и публикация.</p>
+    </div>
+  </div>
+
+  <div class="case rv">
+    <div>
+      <div class="tag">Июнь 2019 — Сентябрь 2021 · Махачкала</div>
+      <h3>Astore</h3>
+      <div class="role">SMM-менеджер · смартфоны, гаджеты, аксессуары</div>
+      <ul>
+        <li>Перешёл на регулярный короткий видеоконтент и обзоры товаров.</li>
+        <li>Разработал форматы, работающие не только на охват, но и на формирование спроса.</li>
+        <li>Собирал данные о спросе у продавцов и встраивал в контент-план; продвигал сезонные акции и новинки.</li>
+      </ul>
+      <div class="nums"><div><b>+45%</b><span>охваты и вовлечённость</span></div><div><b>2 г. 4 мес.</b><span>в проекте</span></div></div>
+    </div>
+    <div></div>
+  </div>
+</section>
+
+<!-- 06 МАКЕТЫ -->
+<section id="designs" class="white">
+  <span class="pg">06 / 08</span>
+  <div class="kicker rv">Визуал</div>
+  <h2 class="h2 rv">Макеты<br>обложек</h2>
+  <p class="lead rv" style="margin-top:22px">Обложка решает, остановится ли человек в ленте. Ставлю задачи дизайнерам и делаю макеты сам: крупный оффер, контраст, один смысл на кадр.</p>
+  <div class="designs">
+    <figure class="rv"><img src="assets/img/mk1.jpg" alt=""><figcaption>«Вы не видели таких цен на SMEG» — цена и интрига</figcaption></figure>
+    <figure class="rv"><img src="assets/img/mk2.jpg" alt=""><figcaption>«Немецкая кофемашина: скидка» — продукт и выгода</figcaption></figure>
+    <figure class="rv"><img src="assets/img/mk4.jpg" alt=""><figcaption>«Новинки от SMEG» — повод зайти в магазин</figcaption></figure>
+    <figure class="rv"><img src="assets/img/mk5.jpg" alt=""><figcaption>«Кинотеатр прямо у тебя дома» — эмоция вместо характеристик</figcaption></figure>
+  </div>
+</section>
+
+<!-- 07 ПРОЦЕСС -->
+<section id="process" class="red">
+  <span class="pg">07 / 08</span>
+  <div class="kicker rv">Как я работаю</div>
+  <h2 class="h2 rv">От идеи до<br>отчёта</h2>
+  <div class="steps">
+    <div class="st rv"><small>01</small><h4>Анализ</h4><p>Рынок, конкуренты, ЦА, цены и ассортимент.</p></div>
+    <div class="st rv"><small>02</small><h4>Стратегия</h4><p>Контент-план, привязанный к коммерческим задачам.</p></div>
+    <div class="st rv"><small>03</small><h4>Сценарий</h4><p>Хук за 2 секунды, оффер, призыв к действию.</p></div>
+    <div class="st rv"><small>04</small><h4>Съёмка и монтаж</h4><p>Reels и Stories, ТЗ для дизайнеров и видеографов.</p></div>
+    <div class="st rv"><small>05</small><h4>Выкладка</h4><p>Публикация, работа с комментариями и обращениями.</p></div>
+    <div class="st rv"><small>06</small><h4>Таргет</h4><p>Запуск, A/B-тесты креативов, оптимизация по CPL и CTR.</p></div>
+    <div class="st rv"><small>07</small><h4>Отчёт</h4><p>Качество лидов, воронка, новые гипотезы.</p></div>
+  </div>
+</section>
+
+<!-- СКИЛЛЫ (часть 07) -->
+<section id="skills" class="paper" style="min-height:auto">
+  <div class="kicker rv">Навыки</div>
+  <h2 class="h2 rv" style="font-size:clamp(30px,4.6vw,70px)">Инструменты<br>и база</h2>
+  <div class="cols">
+    <div class="col rv"><h4>Компетенции</h4>
+      <span class="chip">SMM-стратегия</span><span class="chip">Контент-маркетинг</span><span class="chip">Контент-планирование</span><span class="chip">Копирайтинг</span><span class="chip">Сценарии</span><span class="chip">Лидогенерация</span><span class="chip">B2B-маркетинг</span><span class="chip">Анализ ЦА</span><span class="chip">Конкурентный анализ</span><span class="chip">Продвижение бренда</span><span class="chip">Таргетированная реклама</span><span class="chip">Анализ рекламных кампаний</span><span class="chip">Adobe Photoshop</span><span class="chip">AI</span>
+    </div>
+    <div class="col rv"><h4>Образование</h4>
+      <p><b>2025 · Бакалавр</b><br>Дагестанский государственный технический университет — Информационные системы и управление, прикладная информатика в государственном и муниципальном управлении</p>
+      <p><b>2019 · Неоконченное высшее</b><br>Российская правовая академия — Юриспруденция</p>
+    </div>
+    <div class="col rv"><h4>Языки</h4>
+      <p><b>Русский</b> — C2, в совершенстве</p><p><b>English</b> — C1, продвинутый</p><p><b>العربية</b> — B1, средний</p><p><b>Аварский</b> — родной</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 ФИНАЛ -->
+<section id="final" class="dark">
+  <span class="pg">08 / 08</span>
+  <div class="kicker rv">Напоследок</div>
+  <div class="final-text rv">
+    <p>Если в вашем арсенале есть вопросы типа «кем вы видите себя через n лет» или «почему вы выбрали именно нас?» — вы мне не подходите, не тратьте мое и ваше время.</p>
+    <p>Я знаю маркетинг и умею генерировать лиды, а кем я буду через 5 лет знает только Аллах.</p>
+  </div>
+  <div class="contacts rv">
+    <a class="btn" href="https://t.me/uskudu" target="_blank" rel="noopener">Telegram @uskudu</a>
+    <a class="btn ghost" href="tel:+79282882308">+7 (928) 288-23-08</a>
+  </div>
+  <footer><span>© 2026 Абулайсов Расул</span><span>SMM · Reels · Performance</span></footer>
+</section>
+
+<script>
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// count-up
+const co=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return;co.unobserve(e.target);
+  const el=e.target,to=parseFloat(el.dataset.count),d=+el.dataset.dec||0,suf=el.dataset.suf||'';
+  const t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1400,1),v=to*(1-Math.pow(1-p,3));
+    el.textContent=v.toFixed(d).replace('.',',')+(p<1?'':suf);
+    if(p<1)requestAnimationFrame(f)})(t0);
+}),{threshold:.6});
+document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+// reels
+let cur=null;
+document.querySelectorAll('.reel').forEach(r=>r.addEventListener('click',()=>{
+  if(cur&&cur!==r){const v=cur.querySelector('video');if(v){v.pause()}cur.classList.remove('on')}
+  let v=r.querySelector('video');
+  if(!v){v=document.createElement('video');v.src=r.dataset.v;v.playsInline=true;v.loop=true;v.controls=true;
+    r.querySelector('img').replaceWith(v)}
+  if(r.classList.contains('on')&&!v.paused){v.pause();r.classList.remove('on');return}
+  v.play();r.classList.add('on');cur=r;
+}));
+</script>
+</body>
+</html>
