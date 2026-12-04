@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rasul Abulaisov — Social Media Manager Portfolio</title>
 <meta name="description" content="Портфолио SMM-специалиста Расула Абулайсова: Reels, таргетированная реклама, лидогенерация, аналитика.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/fav-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/fav-512.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@400;600;800&display=swap" rel="stylesheet">
@@ -132,6 +136,10 @@ nav ul a{opacity:.8}nav ul a:hover{opacity:1}
 .reel.on .pl{opacity:0;pointer-events:none}
 .reel .cap{position:absolute;left:14px;right:14px;bottom:12px;font-size:12px;font-weight:700;z-index:2;pointer-events:none;text-shadow:0 1px 8px #000}
 .hint{font-size:12px;opacity:.55;margin-top:6px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px;align-items:start}
+.shots figure{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.shots figcaption{padding:10px 14px;font-size:12px;opacity:.8}
+@media(max-width:600px){.shots{grid-template-columns:1fr}}
 
 /* DESIGNS */
 .designs{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:6vh;align-items:start}
@@ -338,6 +346,10 @@ footer{margin-top:9vh;display:flex;justify-content:space-between;font-size:12px;
         <div class="reel" data-v="assets/v/reel10.mp4"><img src="assets/img/reel10.jpg" alt=""><div class="pl"><i></i></div><div class="cap">Чанганы всё чаще приезжают</div></div>
       </div>
       <p class="hint">Ролик снят и смонтирован на территории автосервиса.</p>
+      <div class="shots">
+        <figure><img src="assets/img/as1.jpg" alt="Статистика Reels Асгаз"><figcaption>Reels о ГБО на Changan: 112–113 тыс. просмотров на ролик.</figcaption></figure>
+        <figure><img src="assets/img/as2.jpg" alt="Сетка Reels Асгаз с просмотрами"><figcaption>Серия экспертных роликов: до 177 тыс. просмотров, пять роликов — свыше 110 тыс.</figcaption></figure>
+      </div>
     </div>
   </div>
 
